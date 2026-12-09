@@ -8,3 +8,5 @@ authors:
 type: software
 repository-code: "https://github.com/nurlan-finance/portfolio-optimization-research"
 abstract: "Selected methodological code and documentation for an independent retrospective portfolio research project."
+
+# Mixed licensing: see LICENSE.md for file-specific terms and exclusions.
