@@ -34,4 +34,8 @@ The selected code in this release is not the full historical reproduction notebo
 
 ## Publication
 
-Private release candidate, December 2026. Public release and licensing are pending author approval and data-rights review. No DOI has been assigned.
+Private release candidate, December 2026. Scoped licensing has been authorized by the author; public visibility remains pending final approval. Full empirical materials remain excluded pending data-rights review. No DOI has been assigned.
+
+## Licensing
+
+Selected original code and tests: MIT. Original author-controlled methodological prose: CC BY 4.0. See the [licensing scope](LICENSE.md) for exclusions and attribution. Third-party materials are not relicensed.
