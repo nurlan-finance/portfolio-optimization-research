@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.zip
+*.csv
+*.xlsx
+*.pdf
+portfolio_reproduction_outputs/
+data/
+outputs/
