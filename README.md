@@ -14,8 +14,15 @@ This repository is a separate, restricted release candidate. It does not distrib
 - [Data availability and rights](documentation/DATA_AVAILABILITY.md)
 - [Reproducibility and verification scope](documentation/REPRODUCIBILITY.md)
 - [Selected research code](code/README.md)
+- [Algorithm dependencies](requirements-code.txt)
 - [Original research dependencies](requirements.txt)
 - [Release checklist](RELEASE_CHECKLIST.md)
+
+## Synthetic code validation
+
+On 9 December 2026, the selected code passed all 11 synthetic unit tests in GitHub Actions (Python 3.12.16). These tests use generated inputs only and do not reproduce historical investment results. The first run failed during import because packaging was missing; the dependency was added and the corrected run passed. See [successful run](https://github.com/nurlan-finance/portfolio-optimization-research/actions/runs/48309609551).
+
+Run locally with `python -m pip install -r requirements-code.txt` followed by `python -m unittest discover -s tests -v`.
 
 ## Research status
 
