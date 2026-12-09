@@ -10,6 +10,8 @@ This repository is a separate, restricted release candidate. It does not distrib
 
 ## Materials
 
+- [Research overview — methodological companion](RESEARCH_OVERVIEW.md)
+
 - [Methodology](documentation/METHODOLOGY.md)
 - [Data availability and rights](documentation/DATA_AVAILABILITY.md)
 - [Reproducibility and verification scope](documentation/REPRODUCIBILITY.md)
