@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these research materials, please cite the author and the specific version used."
+title: "Portfolio Optimization and Risk Management"
+authors:
+  - family-names: Humbatov
+    given-names: Nurlan
+    affiliation: "Azerbaijan State University of Economics (UNEC)"
+type: software
+repository-code: "https://github.com/nurlan-finance/portfolio-optimization-research"
+abstract: "Selected methodological code and documentation for an independent retrospective portfolio research project."
