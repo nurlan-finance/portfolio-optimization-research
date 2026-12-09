@@ -16,3 +16,14 @@ Sources:
 - https://fred.stlouisfed.org/legal/terms/
 
 No legal clearance or permission to redistribute third-party data is asserted.
+
+## Release scope decision — 9 December 2026
+
+The Yahoo general terms restrict reproduction, distribution and derivative use of service content. The applicable regional agreement, vendor-specific rights and any exceptions must be established separately. The FRED series page identifies DGS3MO as Public Domain: Citation Requested.
+
+The restricted release candidate contains original methodological explanations, selected algorithm implementations and synthetic tests only. No market-price series, empirical output tables, historical charts, spreadsheet or full manuscript is distributed. This is a conservative publication-scope decision, not legal clearance for those excluded materials.
+
+References reviewed:
+- https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html
+- https://fred.stlouisfed.org/series/DGS3MO/
+- https://fred.stlouisfed.org/legal/
