@@ -6,9 +6,11 @@ Independent empirical research project by Nurlan Humbatov, finance student at Az
 
 The original study examines multi-asset ETF portfolio construction, rolling historical backtesting, transaction costs, statistical inference, robustness and hypothetical investor risk preferences over 2015–2025. It compares equal weighting, a traditional 60/40 allocation, minimum variance, maximum Sharpe and a US equity benchmark.
 
-This repository is a separate, restricted release candidate. It does not distribute historical market data or empirical result files. The complete research archive remains private.
+This repository is a separate, public, restricted-scope release. It does not distribute historical market data or empirical result files. The complete research archive remains private.
 
 ## Materials
+
+- **[Research executive summary](EXECUTIVE_SUMMARY.md)** — concise academic introduction and review guide.
 
 - [Research overview — methodological companion](RESEARCH_OVERVIEW.md)
 
@@ -34,7 +36,7 @@ The selected code in this release is not the full historical reproduction notebo
 
 ## Publication
 
-Private release candidate, December 2026. Scoped licensing has been authorized by the author; public visibility remains pending final approval. Full empirical materials remain excluded pending data-rights review. No DOI has been assigned.
+Public restricted-scope repository, December 2026. Scoped licensing has been authorized by the author. Full empirical materials remain excluded pending data-rights review. No DOI has been assigned.
 
 ## Licensing
 
